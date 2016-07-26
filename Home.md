@@ -1,1 +1,1 @@
-Welcome to the telegrambot wiki!
+Welcome to the TelegramBot wiki!
